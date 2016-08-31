@@ -1,6 +1,6 @@
-Welcome to the RaAuth wiki!
+Welcome to the Rapa wiki!
 
-**RaAuth** is a simple Auth server writen in python with the aim of creating a simple and easy way to authenticate wifidog users through a RADIUS server.
+**Rapa** `Radius Auth server write in Python` is a simple Auth server writen in python with the aim of creating a simple and easy way to authenticate wifidog users through a RADIUS server.
 To work requires 
  1. following python libraries:
    * pyrad
